@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>FarmaOnline</title>
+  <link rel="stylesheet" href="assets/styles.css"/>
+  <meta name="description" content="Farmácia online - compra e venda de medicamentos"/>
+
+</head>
+<body>
+
+  <header class="header">
+    <div class="container inner">
+      <a class="logo" href="index.html">💊 FarmaOnline</a>
+      <div class="search"><input placeholder="Buscar medicamentos..."></div>
+      <nav class="nav">
+        <a href="produtos.html">Produtos</a>
+        <a href="carrinho.html">🛒 <span data-cart-count>0</span></a>
+        <a href="conta.html">👤 Minha Conta</a>
+      </nav>
+    </div>
+  </header>
+
+<main class="container">
+  <h2>Checkout</h2>
+  <div class="row" style="margin-top:12px">
+    <section class="content">
+      <div class="card">
+        <h3>Endereço de Entrega</h3>
+        <label class="label">CEP</label><input id="cep" class="input" placeholder="00000-000">
+        <label class="label">Endereço</label><input class="input" placeholder="Rua...">
+        <label class="label">Cidade</label><input class="input" placeholder="Cidade - UF">
+      </div>
+      <div class="card" style="margin-top:12px">
+        <h3>Pagamento</h3>
+        <select class="input">
+          <option>Pix</option>
+          <option>Cartão de crédito</option>
+        </select>
+      </div>
+      <div class="card notice" style="margin-top:12px">
+        Ao finalizar a compra, você concorda com a Política de Privacidade e Termos de Uso.
+      </div>
+      <button class="btn" style="margin-top:12px">Finalizar Compra</button>
+    </section>
+    <aside class="side">
+      <div class="card">
+        <h3>Resumo</h3>
+        <div class="small">Subtotal: <span id="checkout-subtotal">R$ 0,00</span></div>
+        <div class="small">Frete: <span id="checkout-frete">R$ 0,00</span></div>
+        <hr class="sep">
+        <div><b>Total: <span id="checkout-total">R$ 0,00</span></b></div>
+        <hr class="sep">
+        <label class="label">Cupom</label>
+        <div style="display:flex;gap:8px"><input id="cupom" class="input" placeholder="BEMVINDO10 ou FRETEGRATIS"><button id="aplicar-cupom" class="btn">Aplicar</button></div>
+        <hr class="sep">
+        <a class="btn" href="carrinho.html">Ver carrinho</a>
+      </div>
+    </aside>
+  </div>
+</main>
+
+  
+  <footer class="footer" style="text-align:left">
+    <div class="container" style="display:grid;gap:16px;grid-template-columns:repeat(4,1fr)">
+      <div>
+        <div style="font-weight:800">💊 FarmaOnline</div>
+        <p class="small">Sua farmácia de confiança com entrega em todo o Brasil.</p>
+        <div class="small">📍 Rua das Flores, 123 – São Paulo/SP</div>
+        <div class="small">📞 (11) 3333-4444</div>
+        <div class="small">✉️ sac@farmaciaonline.com.br</div>
+      </div>
+      <div>
+        <div style="font-weight:700">Links Rápidos</div>
+        <div class="small"><a href="#" style="color:inherit;text-decoration:none">Sobre Nós</a></div>
+        <div class="small"><a href="#" style="color:inherit;text-decoration:none">Como Comprar</a></div>
+        <div class="small"><a href="#" style="color:inherit;text-decoration:none">Política de Privacidade</a></div>
+        <div class="small"><a href="#" style="color:inherit;text-decoration:none">Termos de Uso</a></div>
+      </div>
+      <div>
+        <div style="font-weight:700">Categorias</div>
+        <div class="small">Medicamentos</div>
+        <div class="small">Cosméticos</div>
+        <div class="small">Higiene</div>
+        <div class="small">Suplementos</div>
+        <div class="small">Dermocosméticos</div>
+      </div>
+      <div>
+        <div style="font-weight:700">Redes & Atendimento</div>
+        <div class="small">🕑 Seg–Sex 8h–18h | Sáb 8h–14h</div>
+        <div class="small">📸 Instagram • 📘 Facebook • ▶️ YouTube</div>
+      </div>
+    </div>
+    <div class="container" style="border-top:1px solid #ddd;margin-top:12px;padding-top:12px">
+      © 2025 FarmaOnline — CNPJ 00.000.000/0001-00 | AFE/ANVISA XXXX | CRF/SP XXXXX
+    </div>
+    <script src="assets/app.js"></script>
+  </footer>
+
+
+</body>
+</html>
